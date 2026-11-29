@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Looking for a new junior role as a Full Stack / TypeScript / Front- or Backend-focused Developer! Contact me on LinkedIn to open the conversation on potentially working together :) 
+Looking for a new junior role as a **Full Stack / TypeScript / Front- or Backend-focused Developer**! Contact me on LinkedIn to open the conversation on potentially working together :) 
 
 ### 🎓 Certifications
 
